@@ -1,0 +1,8 @@
+streamlit
+pandas
+plotly
+google-generativeai
+Pillow
+numpy
+scipy
+statsmodels
